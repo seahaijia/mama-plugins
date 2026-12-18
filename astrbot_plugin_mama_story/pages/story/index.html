@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>妈妈的故事 · 故事与成长管理</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJyYW5kVGlsZSIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzVkOGVkOSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzFjNDM1YiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI5OCIgaGVpZ2h0PSI5OCIgcng9IjI0IiBmaWxsPSJ1cmwoI2JyYW5kVGlsZSkiLz48cmVjdCB4PSIxLjUiIHk9IjEuNSIgd2lkdGg9Ijk3IiBoZWlnaHQ9Ijk3IiByeD0iMjMuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iMC4yNiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuNzUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMSAxKSBzY2FsZSg0LjA4MzMpIj48cGF0aCBkPSJNNCA1LjYgQzYuNiA0LjYgOS4yIDQuNiAxMiA2IEMxNC44IDQuNiAxNy40IDQuNiAyMCA1LjYgVjE4LjQgQzE3LjQgMTcuNSAxNC44IDE3LjUgMTIgMTguOSBDOS4yIDE3LjUgNi42IDE3LjUgNCAxOC40IFoiLz48cGF0aCBkPSJNMTIgNiBWMTguOSIvPjxwYXRoIGQ9Ik0xNS42IDEwLjkgVjE1LjkgTDE0LjM1IDE0Ljc1IEwxMy4xIDE1LjkgVjEwLjkiLz48L2c+PC9zdmc+" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- 统一线性 SVG 图标雪碧图（24×24 / 1.75 描边 / currentColor） -->
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="svg-sprite">
+    <symbol id="i-story" viewBox="0 0 24 24">
+      <path d="M4 5.6 C6.6 4.6 9.2 4.6 12 6 C14.8 4.6 17.4 4.6 20 5.6 V18.4 C17.4 17.5 14.8 17.5 12 18.9 C9.2 17.5 6.6 17.5 4 18.4 Z"/>
+      <path d="M12 6 V18.9"/>
+      <path d="M15.6 10.9 V15.9 L14.35 14.75 L13.1 15.9 V10.9"/>
+    </symbol>
+    <symbol id="i-growth" viewBox="0 0 24 24">
+      <path d="M12 20v-8"/>
+      <path d="M12 12c0-4 3-6 7-6 0 4-2 7-7 7Z"/>
+      <path d="M12 14c0-3-2-5-6-5 0 3 2 6 6 5Z"/>
+    </symbol>
+    <symbol id="i-summary" viewBox="0 0 24 24">
+      <rect x="4.5" y="4.5" width="15" height="15" rx="2.5"/>
+      <path d="M8 9h8M8 12h8M8 15h5"/>
+    </symbol>
+    <symbol id="i-sessions" viewBox="0 0 24 24">
+      <path d="M4 6.5h16v11H9l-4 3v-3H4z"/>
+      <path d="M8 10.5h8M8 13.5h5"/>
+    </symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24">
+      <path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4"/>
+      <path d="M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4"/>
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14"/>
+    </symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24">
+      <path d="M12 3.5c.7 4 1.6 6.2 5.8 7.4-4.2 1.2-5.1 3.4-5.8 7.4-.7-4-1.6-6.2-5.8-7.4 4.2-1.2 5.1-3.4 5.8-7.4Z"/>
+      <path d="M18.5 15.5c.3 1.6.7 2.5 2.3 3-1.6.5-2 1.4-2.3 3-.3-1.6-.7-2.5-2.3-3 1.6-.5 2-1.4 2.3-3Z"/>
+    </symbol>
+    <symbol id="i-switch" viewBox="0 0 24 24">
+      <path d="M4 8h13l-3-3M20 16H7l3 3"/>
+    </symbol>
+    <symbol id="i-link" viewBox="0 0 24 24">
+      <path d="M10 14a4 4 0 0 0 5.7 0l2.3-2.3a4 4 0 0 0-5.7-5.7L11 7.3"/>
+      <path d="M14 10a4 4 0 0 0-5.7 0L6 12.3a4 4 0 0 0 5.7 5.7l1.3-1.3"/>
+    </symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24">
+      <path d="M4 20l4.5-1 10-10-3.5-3.5-10 10L4 20Z"/>
+      <path d="M13 5.5l3.5 3.5"/>
+    </symbol>
+    <symbol id="i-archive" viewBox="0 0 24 24">
+      <rect x="4" y="5" width="16" height="4" rx="1"/>
+      <path d="M6 9v10h12V9M9 13h6"/>
+    </symbol>
+    <symbol id="i-restore" viewBox="0 0 24 24">
+      <path d="M4 12a8 8 0 1 0 3-6.2M4 4v5h5"/>
+    </symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24">
+      <path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13M10 11v6M14 11v6"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M5 12.5l4.5 4.5L19 7.5"/>
+    </symbol>
+    <symbol id="i-x" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18"/>
+    </symbol>
+    <symbol id="i-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8.5"/>
+      <path d="M12 11v5"/>
+      <circle cx="12" cy="7.8" r=".9" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24">
+      <path d="M12 4l8.5 15h-17L12 4Z"/>
+      <path d="M12 9.5v4.5"/>
+      <circle cx="12" cy="16.6" r=".9" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-error" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8.5"/>
+      <path d="M9 9l6 6M15 9l-6 6"/>
+    </symbol>
+  </svg>
+
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <defs>
+              <linearGradient id="brandTile" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#5d8ed9"/>
+                <stop offset="1" stop-color="#1c435b"/>
+              </linearGradient>
+            </defs>
+            <rect x="1" y="1" width="98" height="98" rx="24" fill="url(#brandTile)"/>
+            <rect x="1.5" y="1.5" width="97" height="97" rx="23.5" fill="none" stroke="#fff" stroke-opacity="0.26" stroke-width="1"/>
+            <g fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" transform="translate(1 1) scale(4.0833)">
+              <path d="M4 5.6 C6.6 4.6 9.2 4.6 12 6 C14.8 4.6 17.4 4.6 20 5.6 V18.4 C17.4 17.5 14.8 17.5 12 18.9 C9.2 17.5 6.6 17.5 4 18.4 Z"/>
+              <path d="M12 6 V18.9"/>
+              <path d="M15.6 10.9 V15.9 L14.35 14.75 L13.1 15.9 V10.9"/>
+            </g>
+          </svg>
+        </div>
+        <div>
+          <h1>妈妈的故事</h1>
+          <p class="muted tiny" id="conn-status">连接检查中…</p>
+        </div>
+      </div>
+      <div class="top-controls">
+        <label class="select-field">
+          <svg class="icon" aria-hidden="true"><use href="#i-sessions"/></svg>
+          <select id="session-select" class="input select"></select>
+        </label>
+        <span id="active-script-pill" class="pill muted">剧本检查中…</span>
+        <button id="btn-refresh" class="btn ghost small" type="button">
+          <svg class="icon" aria-hidden="true"><use href="#i-refresh"/></svg><span>刷新</span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="功能页签">
+      <button class="tab active" data-tab="stories" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-story"/></svg><span>故事管理</span>
+      </button>
+      <button class="tab" data-tab="growth" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-growth"/></svg><span>成长审批</span>
+      </button>
+      <button class="tab" data-tab="summary" type="button">
+        <svg class="icon" aria-hidden="true"><use href="#i-summary"/></svg><span>摘要与联动</span>
+      </button>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- 故事管理 -->
+    <section class="panel active" id="panel-stories">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>新建故事</h2>
+            <p class="muted tiny">留空 script_id 时会自动绑定 Memory 当前亮绿灯启用的剧本。</p>
+          </div>
+        </div>
+        <div class="row wrap">
+          <input id="new-story-title" class="input grow" placeholder="输入故事标题，例如：转学第一周" />
+          <input id="new-story-script" class="input script-input" placeholder="script_id（可留空）" />
+          <button id="btn-create-story" class="btn primary" type="button">
+            <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>新建并切换</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>故事列表</h2>
+          <span class="muted tiny" id="stories-count"></span>
+        </div>
+        <div id="story-list" class="story-list">
+          <div class="empty-state">
+            <svg class="icon" aria-hidden="true"><use href="#i-story"/></svg>
+            <div class="empty-title">正在加载故事…</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 成长审批 -->
+    <section class="panel" id="panel-growth">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>人设成长控制</h2>
+            <p class="muted tiny" id="growth-mode-desc">正在读取审批模式…</p>
+          </div>
+          <div class="row wrap">
+            <button id="btn-approval-switch" class="torch-switch" type="button">
+              <span class="torch-knob"></span>
+              <span class="torch-label">需审批</span>
+            </button>
+            <button id="btn-manual-reflect" class="btn primary small" type="button">
+              <svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg><span>立即反思</span>
+            </button>
+          </div>
+        </div>
+        <div class="row wrap" id="growth-filters">
+          <button class="chip active" data-status="" type="button">全部</button>
+          <button class="chip" data-status="proposed" type="button">待审批</button>
+          <button class="chip" data-status="applied" type="button">已生效</button>
+          <button class="chip" data-status="rejected" type="button">已拒绝</button>
+          <button class="chip" data-status="revoked" type="button">已撤回</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>最近一次反思</h2>
+          <span class="muted tiny" id="growth-reflection-time">—</span>
+        </div>
+        <p class="muted tiny" id="growth-reflection-progress">正在读取反思进度…</p>
+        <pre id="growth-reflection-text" class="summary-box">尚未触发成长反思。</pre>
+      </div>
+
+      <div id="proposal-list" class="proposal-list"></div>
+    </section>
+
+    <!-- 摘要与联动 -->
+    <section class="panel" id="panel-summary">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>当前活动故事摘要</h2>
+            <p class="muted tiny" id="summary-meta">—</p>
+          </div>
+        </div>
+        <pre id="summary-text" class="summary-box">暂无滚动摘要</pre>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>剧情联动摘要包</h2>
+            <p class="muted tiny">供后续多媒体联动使用：只汇总摘要、场景、人物与可选即兴灵感，不复制长期记忆。</p>
+          </div>
+          <span class="pill muted" id="improv-status">即兴大纲：读取中…</span>
+        </div>
+        <pre id="scene-pack-text" class="summary-box">请先在「故事管理」新建或切换一个活动故事。</pre>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>写作素材（只读内置）</h2>
+            <p class="muted tiny">内置 13 条写作素材，按本轮对话关键词轻量命中；不需要编辑，可在插件设置里一键关闭。</p>
+          </div>
+          <span class="pill ok" id="writing-guide-status">写作素材：读取中…</span>
+        </div>
+        <pre id="writing-guide-hits" class="summary-box">尚未读取本轮命中的写作素材。</pre>
+      </div>
+    </section>
+  </div>
+
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div class="modal-icon" id="modal-icon" aria-hidden="true">
+          <svg class="icon"><use href="#i-info"/></svg>
+        </div>
+        <div>
+          <h3 id="modal-title">确认</h3>
+          <p id="modal-desc" class="muted tiny"></p>
+        </div>
+      </div>
+      <input id="modal-input" class="input hidden modal-input" />
+      <div class="modal-actions">
+        <button id="modal-cancel" class="btn ghost small" type="button">取消</button>
+        <button id="modal-ok" class="btn primary small" type="button">确定</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

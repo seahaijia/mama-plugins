@@ -1,0 +1,8 @@
+name: astrbot_plugin_mama_memory
+display_name: 妈妈专属记忆
+author: 伽伽
+version: 1.3.0
+desc: 专属人格、设定、语义检索与长期生活记忆系统；核心人格每轮强制注入，记忆按角色知情权限过滤。
+short_desc: 独立人格与长期记忆
+support_platforms:
+  - aiocqhttp

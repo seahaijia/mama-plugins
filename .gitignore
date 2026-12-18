@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Runtime data / secrets
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+logs/
+.env
+.env.*
+*.pem
+*.key
+
+# Build artifacts / local deps
+dist/
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db

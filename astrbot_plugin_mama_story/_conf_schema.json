@@ -1,0 +1,96 @@
+{
+  "enable_story_command": {
+    "description": "启用管理员基础故事管理命令",
+    "type": "bool",
+    "default": true
+  },
+  "summary_interval_turns": {
+    "description": "滚动摘要触发轮数",
+    "hint": "只在新增回合达到该间隔时尝试摘要；允许 15-20 轮。摘要失败会保留旧摘要并标记 stale，不会每轮重试。",
+    "type": "int",
+    "default": 18,
+    "slider": {
+      "min": 15,
+      "max": 20,
+      "step": 1
+    }
+  },
+  "turn_deadline_seconds": {
+    "description": "单回合 slot 超时秒数",
+    "hint": "超过后下一次 begin 会惰性回收该 canonical story_root 的 slot。默认 300 秒。",
+    "type": "int",
+    "default": 300,
+    "slider": {
+      "min": 30,
+      "max": 1800,
+      "step": 30
+    }
+  },
+  "growth_enabled": {
+    "description": "启用苏知晚人设成长（P1-A）",
+    "hint": "默认关闭。开启后按 10-15 轮低频反思，并可手动 /成长 反思；不会每轮调用模型。",
+    "type": "bool",
+    "default": false
+  },
+  "growth_reflection_interval_min": {
+    "description": "自动反思最小间隔（轮）",
+    "hint": "累计回合达到随机区间时触发一次反思。默认 10。",
+    "type": "int",
+    "default": 10,
+    "slider": {
+      "min": 10,
+      "max": 15,
+      "step": 1
+    }
+  },
+  "growth_reflection_interval_max": {
+    "description": "自动反思最大间隔（轮）",
+    "type": "int",
+    "default": 15,
+    "slider": {
+      "min": 10,
+      "max": 15,
+      "step": 1
+    }
+  },
+  "growth_auto_tick_seconds": {
+    "description": "成长通知 Outbox 维护周期（秒）",
+    "hint": "负责租约恢复、到期回队和领取发送；默认 120 秒（已支持在网页后台直接审批）。",
+    "type": "int",
+    "default": 120,
+    "slider": {
+      "min": 10,
+      "max": 600,
+      "step": 10
+    }
+  },
+  "blocked_platforms": {
+    "description": "屏蔽的平台 ID（不进入 Story）",
+    "hint": "逗号分隔，默认屏蔽 dafeiyu2。",
+    "type": "string",
+    "default": "dafeiyu2"
+  },
+  "improv_outline_enabled": {
+    "description": "启用即兴剧情大纲（替代旧的临场自由空间 free_play_mode）",
+    "hint": "开启后在后台按当前摘要、场景与最近对话，低频生成 1～3 句可选即兴灵感，放入动态尾巴；不是固定剧情，模型可忽略。建议把 Memory 的「临场自由空间强度」设为 off 以免重复提示。",
+    "type": "bool",
+    "default": true
+  },
+  "improv_outline_interval_turns": {
+    "description": "即兴剧情大纲刷新间隔（轮）",
+    "hint": "默认每 4 轮刷新一次；场景、阶段或地点变化时也会刷新。只在后台低频调用模型，不会每轮调用。",
+    "type": "int",
+    "default": 4,
+    "slider": {
+      "min": 2,
+      "max": 10,
+      "step": 1
+    }
+  },
+  "writing_materials_enabled": {
+    "description": "写作素材库（内置 13 条，只读）",
+    "hint": "只读内置 13 条写作素材：冲突动作、伸手与触碰、面部表情、眼神、日常便服与制服、迟疑、紧张、对白、睡眠与苏醒、调侃口吻、内心独白、叙事技法基线、节奏控制。按本轮对话关键词最多命中 2 条，放入动态尾巴，不进入固定前缀；不需要编辑，可在这里一键开启或关闭。",
+    "type": "bool",
+    "default": true
+  }
+}
