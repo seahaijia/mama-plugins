@@ -1,5 +1,11 @@
 # Mama Plugins
 
+> **本仓库已拆分为两个独立插件仓库（AstrBot 需要单插件仓库根目录）**：
+> - 妈妈的故事：https://github.com/seahaijia/astrbot_plugin_mama_story
+> - 妈妈专属记忆：https://github.com/seahaijia/astrbot_plugin_mama_memory
+>
+> 两个插件必须同版本（v1.3.0）搭配使用；本仓库仅保留作历史归档。
+
 AstrBot 4.29.x 配套的两个插件，必须按同一版本配套升级：
 
 | 目录 | 插件显示名 | 包标识 | 版本 |
